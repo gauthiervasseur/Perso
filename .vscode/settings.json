@@ -1,0 +1,16 @@
+{
+    "markdown.marp.themes": [
+        "./styles/page_perso.css",,
+}
+
+{
+  "cSpell.language": "fr,fr-FR,en",
+  "cSpell.enabledLanguageIds": [
+    "markdown",
+    "plaintext",
+    "yaml",
+    "json",
+    "javascript",
+    "typescript"
+  ]
+}

@@ -1,0 +1,630 @@
+/**
+ * @theme afp
+ * @auto-scaling fittingHeader,math
+ */
+
+@import 'default';
+
+
+p, ul, ol li, ol li::before, ol, footer, header, th, td, ol, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif;
+  }
+
+  
+  :root {
+    --h1col: #002B49;
+    --h2col: #0085AD;
+    --h3col: #000;
+    --h4col: #77C5D5;
+    --h5col: #002B49;
+    --h6col: #000;
+    --allcol: #000;
+    --BkgNum: #672A7D;
+    --BkdPF: #ffffff;
+    --bkdSec: #3C8C94;
+  }
+  
+  p strong, b {
+      color: #77C5D5; /* Change the color of bold */
+    }
+  
+  h1 strong, h1 b {
+      color: #77C5D5; /* Color for bold text in h2 headings */
+  }
+  
+  h2 strong, h2 b {
+      color: #77C5D5; /* Color for bold text in h2 headings */
+  }
+  
+  pre code {
+    color: var(--text); /* Adjust as needed */
+    font-size: 15px;
+    font-family: 'Monaco', monospace;
+    font-weight: normal;
+
+    overflow: auto; /* Provides scrollbars if needed */
+    overflow-wrap: break-word; /* For breaking long words */
+    word-wrap: break-word; /* Older syntax for breaking long words */
+    white-space: pre-wrap; /* Preserves formatting and allows wrapping */
+
+    line-height: 0.7; /* Reduced line spacing */
+    padding-left: 2px;
+}
+
+  
+  code {
+    color: var(--text);
+    overflow: visible; /* Make sure it's not set to 'hidden' */
+    overflow-wrap: break-word; /* Standard for most modern browsers */
+    overflow-x: auto; /* Horizontal scrollbar if needed */
+    overflow-y: hidden; /* Prevents vertical overflow */
+    word-wrap: break-word; /* Older browsers */
+    overflow-wrap: break-word; /* Standard for most modern browsers */
+    white-space: normal;
+    background-color: #FFC72C;
+    font-size: inherit;
+    font-weight: inherit;
+    font-family: inherit;
+    padding-left: 1px;
+    padding-right: 1px;
+    
+  }
+  
+  p {
+      display: block;
+      color: var(--allcol);
+      /* Font styling */
+      /*font-family: 'Arial', sans-serif; /* Change the font family */ 
+      font-size: 30px; /* Adjust the font size */
+      font-weight: normal; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: normal; /* Options: normal, italic, oblique */
+      line-height: 1; /* Adjust the line spacing */
+      text-align: left; /* Options: left, right, center, justify */
+      /*color: #333333; /* Text color */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+  
+      /* Margin and Padding */
+      margin: 10px 0; /* Adjust the margin around paragraphs */
+      margin-top: 0px;    /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+    /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom: 10px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /*border: 2px solid #000000; /* 2px thick solid black border */
+      /*padding: 10px; /* Optional: Adds space between the text and the border */
+      /*margin: 10px 0; /* Optional: Adds space outside the border */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Horizontal and vertical offset, blur radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  
+  h1 {
+      color: var(--h1col);
+      /* Font styling */
+      /* font-family: 'Century Gothic', sans-serif; */
+      font-size: 55px; /* Adjust the font size */
+      font-weight: bold; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: normal; /* Options: normal, italic, oblique */
+      font-variant: normal; /* Options: normal, small-caps */
+      line-height: 1.2; /* Adjust the line spacing */
+      text-align: left; /* Options: left, right, center, justify */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+      overflow: visible; /* Make sure it's not set to 'hidden' */
+  
+      /* Margin and Padding */
+      margin-top: 0px;   /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+      /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom:0px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  h2 {
+  display: block;
+      color: var(--h2col);
+      font-size: 18px;
+      /* Font styling */
+      /*font-family: 'Rastanty Cortez', sans-serif; /* Change the font family */
+      font-size: 50px; /* Adjust the font size */
+      font-weight: bold; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: italic; /* Options: normal, italic, oblique */
+      font-variant: normal; /* Options: normal, small-caps */
+      line-height: 1; /* Adjust the line spacing */
+      text-align: left; /* Options: left, right, center, justify */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+  
+      /* Margin and Padding */
+      margin-top: 20px;    /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+      /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom: 10px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  
+  }
+  
+  h3 {
+  display: block;
+      color: var(--h3col);
+      /* Font styling */
+      /*font-family: 'Arial', sans-serif; /* Change the font family */
+      font-size: 70px; /* Adjust the font size */
+      font-weight: bold; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: normal; /* Options: normal, italic, oblique */
+      font-variant: normal; /* Options: normal, small-caps */
+      line-height: 1; /* Adjust the line spacing */
+      text-align: left; /* Options: left, right, center, justify */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+  
+      /* Margin and Padding */
+      margin: 10px 0; /* Adjust the margin around paragraphs */
+      margin-top: 10px;    /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+      /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom: 0px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  h4 {
+  display: block;
+      color: var(--h4col);
+      /* Font styling */
+      /*font-family: 'Rastanty Cortez', sans-serif; /* Change the font family */
+      font-size: 120px; /* Adjust the font size */
+      font-weight: bold; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: normal; /* Options: normal, italic, oblique */
+      font-variant: small-caps; /* Options: normal, small-caps */
+      line-height: 1; /* Adjust the line spacing */
+      text-align: center; /* Options: left, right, center, justify */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+  
+      /* Margin and Padding */
+      margin: 10px 0; /* Adjust the margin around paragraphs */
+      margin-top: 10px;    /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+    /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom: 0px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  h5 {
+      display: block;
+      color: var(--h5col);
+      /* Font styling */
+      /*font-family: 'Arial', sans-serif; /* Change the font family */
+      font-size: 100px; /* Adjust the font size */
+      font-weight: bold; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: normal; /* Options: normal, italic, oblique */
+      font-variant: normal; /* Options: normal, small-caps */
+      line-height: 1; /* Adjust the line spacing */
+      text-align: center; /* Options: left, right, center, justify */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+  
+      /* Margin and Padding */
+      margin: 10px 0; /* Adjust the margin around paragraphs */
+      margin-top: 10px;    /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+    /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom: 0px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  h6 {
+     display: block;
+      color: var(--h6col);
+      font-size: 70px;
+      /* Font styling */
+      /*font-family: 'Century Gothic', sans-serif; /* Change the font family */
+      font-weight: bold; /* Options: normal, bold, bolder, lighter, or numbers 100-900 */
+      font-style: normal; /* Options: normal, italic, oblique */
+      font-variant: normal; /* Options: normal, small-caps */
+      line-height: 1; /* Adjust the line spacing */
+      text-align: center; /* Options: left, right, center, justify */
+      text-transform: none; /* Options: none, capitalize, uppercase, lowercase */
+      text-decoration: none; /* Options: none, underline, overline, line-through */
+      letter-spacing: normal; /* Adjust spacing between characters */
+      word-spacing: normal; /* Adjust spacing between words */
+  
+      /* Margin and Padding */
+      margin: 10px 0; /* Adjust the margin around paragraphs */
+      margin-top: 10px;    /* Space above the paragraph */
+      margin-right: 15px;  /* Space to the right of the paragraph */
+      margin-bottom: 10px; /* Space below the paragraph */
+      margin-left: 15px;   /* Space to the left of the paragraph */
+    
+    /* Padding */
+      padding-top: 0px;    /* Space above the content inside the paragraph */
+      padding-right: 0px;  /* Space to the right of the content inside the paragraph */
+      padding-bottom: 0px; /* Space below the content inside the paragraph */
+      padding-left: 0px;   /* Space to the left of the content inside the paragraph */
+  
+      /* Background and Borders */
+      background-color: transparent; /* Background color of paragraph */
+      border: none; /* Border around paragraph: style, width, and color */
+      border-radius: 0; /* Rounded corners for paragraph background */
+  
+      /* Shadow and Effects */
+      text-shadow: none; /* Text shadow: h-shadow, v-shadow, blur-radius, and color */
+      box-shadow: none; /* Box shadow: h-offset, v-offset, blur-radius, spread-radius, color */
+  
+      /* Other properties */
+      white-space: normal; /* Handling of white space: normal, nowrap, pre, pre-wrap, pre-line */
+      overflow: visible; /* Handling content overflow: visible, hidden, scroll, auto */
+      word-break: normal; /* Word breaking: normal, break-all, keep-all, break-word */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  table { 
+    margin-right: auto;
+    margin-left: auto;
+  }
+  
+  th {
+      /* Text formatting */
+      text-align: left; /* Aligns text to the left; you can change it to 'center' or 'right' if needed */
+      font-weight: normal; /* Makes the header text bold */
+      color: var(--Tabhd); /* Sets the text color; choose a color that fits your design */
+      font-size: 18px; /* Sets the font size; adjust as needed */
+      /* font-family: Arial, sans-serif; /* Sets the font family; you can use any font that suits your design */
+  
+      /* Spacing and padding */
+      padding-left: 8px;
+      padding-bottom: 2px;
+      padding-top: 2px;
+      padding-right: 2px;
+      line-height: 1.2; /* Adjusts the line height for better readability */
+  
+      /* Border and background */
+      border-bottom: 2px solid #CCCCCC; /* Adds a bottom border to each header cell */
+      background-color: #F5F5F5; /* Sets a background color for the header; choose a color that fits your design */
+  
+      /* Other styling */
+      vertical-align: middle; /* Aligns content vertically in the middle */
+      text-transform: none; /* Optional: transforms all text to uppercase for a more formal appearance */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+    }
+  
+  tr:nth-child(even) {
+      background-color: #f2f2f2; /* Light gray background */
+  }
+  
+  
+  td {
+      /* Text formatting */
+      text-align: left; /* Aligns text to the left; you can change it to 'center' or 'right' if needed */
+      font-weight: regular; /* Makes the header text bold */
+      color: #333333; /* Sets the text color; choose a color that fits your design */
+      font-size: 18px; /* Sets the font size; adjust as needed */
+      /*font-family: Arial, sans-serif; /* Sets the font family; you can use any font that suits your design */
+       font-variant: normal; /* Options: normal, small-caps */
+  
+      /* Spacing and padding */
+       padding-left: 8px;
+      padding-bottom: 2px;
+      padding-top: 2px;
+      padding-right: 2px;
+      line-height: 1; /* Adjusts the line height for better readability */
+  
+      /* Border and background */
+      border-bottom: 2px solid #CCCCCC; /* Adds a bottom border to each header cell */
+      background-color: #FFFFFF; /* Sets a background color for the header; choose a color that fits your design */
+  
+      /* Other styling */
+      vertical-align: middle; /* Aligns content vertically in the middle */
+      text-transform: none; /* Optional: transforms all text to uppercase for a more formal appearance */
+      hyphens: none; /* Automatic hyphenation: none, manual, auto */
+  }
+  
+  
+  td:nth-child(even){background-color: #ebf0fa}
+
+//* Ordered list */
+ol {
+  margin: 10px 0;
+  padding-left: 2.5em;        /* space for the numbers */
+  
+  list-style-type: decimal;   /* use normal 1., 2., 3… */
+  list-style-position: outside;
+
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 1.6;
+  text-align: left;
+  hyphens: none;
+}
+
+/* Each item */
+ol li {
+  margin: 0.3em 0;
+}
+
+/* Style the numbers themselves */
+ol li::marker {
+  font-weight: normal;        /* or bold if you like */
+  color: var(--lists);        /* your list color */
+}
+
+
+/* Bulleted lists */
+ul {
+  margin: 10px 0;
+  padding-left: 1.1em;        /* controls space between bullet and text */
+  list-style-type: disc;
+  list-style-position: outside;
+
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+/* Items – no extra left padding here */
+ul li {
+  margin: 0.2em 0;
+  padding-left: 0;            /* make sure this is 0 if you had something else */
+}
+
+  
+    Header {
+      display: block;
+      font-size: 10px;
+  }
+  
+    Footer {
+      display: block;
+      font-size: 10px;
+  }
+  
+  img {
+      /* Ensures the image is not larger than its container */
+      max-width: 100%;
+      height: auto;
+  
+      /* Adds a subtle border and some shadow for depth */
+      border: 0px solid #ccc;
+      /* box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);*/
+  
+      /* Adds some space around the image */
+      margin:0px 0;
+  
+      /* Smoothens the image rendering */
+      image-rendering: auto;
+  
+      /* Optional: Rounds the corners of the image */
+      border-radius: 0px;
+  
+      /* Ensures the image doesn’t stretch out of proportion */
+      object-fit: cover;
+  
+      /* Aligns image in case it's inside a container like a figure or a div */
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+  }
+/* === Normalize left edge for text blocks === */
+h1,
+h2,
+p,
+ul,
+ol {
+  margin-left: 15px !important;   /* same left start for everything */
+  margin-right: 15px;
+  text-align: left;
+}
+
+/* === Unordered lists: bullet in margin, text aligned with heading === */
+ul {
+  list-style: none;         /* we’ll draw our own bullet */
+  padding-left: 0;          /* no extra indent */
+}
+
+ul li {
+  position: relative;
+  padding-left: 1.2em;      /* room for bullet, text stays aligned */
+  margin: 0.2em 0;
+}
+
+ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;                  /* sits in the margin */
+  top: 0;
+}
+
+/* === Ordered lists: number in margin, text aligned with heading === */
+ol {
+  list-style: none;         /* custom numbers */
+  padding-left: 0;
+  counter-reset: list-counter;
+}
+
+ol li {
+  position: relative;
+  padding-left: 1.8em;      /* room for number column */
+  margin: 0.3em 0;
+  counter-increment: list-counter;
+}
+
+ol li::before {
+  content: counter(list-counter) ".";
+  position: absolute;
+  left: 0;                  /* number column in the margin */
+  width: 1.6em;
+  text-align: right;
+}
+
+
+
+/* For a slide with 2 columns */
+.columns2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* For a slide with 3 columns */
+.columns3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* For a slide with 1 box left and 2 boxes right vertically aligned */
+.container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.vertical-text-box {
+  width: 45%;
+  font-size: .8em;
+  text-align: left;
+}
+
+.top-text-boxes {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+}
+
+.top-text-box {
+  font-size: .55em;
+  text-align: right;
+}
